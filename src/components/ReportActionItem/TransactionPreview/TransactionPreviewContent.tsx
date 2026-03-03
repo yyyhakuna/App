@@ -332,7 +332,7 @@ function TransactionPreviewContent({
                                                 {!shouldWrapDisplayAmount && (
                                                     <Text
                                                         fontSize={variables.fontSizeNormal}
-                                                        style={[isDeleted && styles.lineThrough, styles.flexShrink0]}
+                                                        style={[isDeleted && styles.lineThrough, styles.flexShrink0, styles.amountSplitMaxWidth]}
                                                         numberOfLines={1}
                                                     >
                                                         {displayAmount}

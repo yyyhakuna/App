@@ -3165,6 +3165,10 @@ const staticStyles = (theme: ThemeColors) =>
             paddingTop: 2,
         },
 
+        amountSplitMaxWidth: {
+            maxWidth: '40%',
+        },
+
         moneyRequestPreviewBoxAvatar: {
             // This should "hide" the right border of the last avatar
             marginRight: -2,
